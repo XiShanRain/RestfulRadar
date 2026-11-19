@@ -134,9 +134,10 @@
                 parentId="tools"
                 instance="com.xishanrain.restful.settings.RestfulToolkitConfigurable"
                 displayName="RestfulRadar"/>
+        <!-- 工具窗口条用 16x16 单色图标（+ _dark 变体），彩色徽章仅留给插件列表 / Marketplace -->
         <toolWindow id="RestfulRadar"
                     anchor="right"
-                    icon="/icons/pluginIcon.png"
+                    icon="/icons/toolWindow.svg"
                     factoryClass="com.xishanrain.restful.navigation.ui.RestServicesToolWindowFactory"
                     doNotActivateOnStart="true"/>
     </extensions>
