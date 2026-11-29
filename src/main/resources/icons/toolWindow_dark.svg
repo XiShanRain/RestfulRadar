@@ -1,0 +1,29 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!--
+        深色主题专用的工具窗口条图标：几何与 toolWindow.svg 完全一致，
+        仅提亮徽章渐变色（起始 #0EA5A5 -> #22CBCB，结束 #4338CA -> #5B5CE0），
+        以及命中点，避免饱和色在深色条纹上发闷、与周边图标对比不足。
+        IDE 会按主题自动选择本文件，无需在 plugin.xml 中单独声明。
+    -->
+    <defs>
+        <linearGradient id="rr-badge" x1="1" y1="1" x2="15" y2="15" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#22CBCB"/>
+            <stop offset="1" stop-color="#5B5CE0"/>
+        </linearGradient>
+        <linearGradient id="rr-sweep" x1="8" y1="3" x2="13" y2="8" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FFFFFF" stop-opacity="0.5"/>
+            <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+    <!-- 徽章底 -->
+    <rect x="1" y="1" width="14" height="14" rx="3.6" fill="url(#rr-badge)"/>
+    <!-- 扫描扇区 -->
+    <path d="M8 8L8 3A5 5 0 0 1 13 8Z" fill="url(#rr-sweep)"/>
+    <!-- 雷达环 -->
+    <circle cx="8" cy="8" r="5" stroke="#FFFFFF" stroke-width="1.2" opacity="0.95"/>
+    <circle cx="8" cy="8" r="2.5" stroke="#FFFFFF" stroke-width="0.9" opacity="0.5"/>
+    <!-- 命中的接口 -->
+    <circle cx="11.5" cy="4.5" r="1.2" fill="#4ADE80"/>
+    <!-- 扫描中心 -->
+    <circle cx="8" cy="8" r="0.9" fill="#FFFFFF"/>
+</svg>
